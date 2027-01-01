@@ -35,6 +35,19 @@
       ],
       "automerge": false,
       "groupName": null
+    },
+    {
+      "description": [
+        "The golang image in a Dockerfile is the same toolchain under another manager and another name, so the rule above does not match it. It compiles the published binary, and a repository may build its image only for a release tag: no check of the pull request would then have used the new version."
+      ],
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchDepNames": [
+        "golang"
+      ],
+      "automerge": false,
+      "groupName": null
     }
   ]
 }
