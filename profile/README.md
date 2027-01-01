@@ -1,5 +1,6 @@
 <h1 align="center">go-net-dns</h1>
 <p align="center"><strong>DNS in Go: an authoritative server, its client, and the rules for host names.</strong></p>
+<p align="center"><a href="https://go-net-dns.github.io/">go-net-dns.github.io</a></p>
 
 ## Repositories
 
